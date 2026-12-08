@@ -1375,7 +1375,7 @@ document.getElementById("dockFinder").addEventListener("click",e=>{e.preventDefa
 
 /* ---------- byGrain© TV ---------- */
 /* playlist links: paste each show's YouTube playlist URL here */
-const SHOW_LINKS={"01":"","02":""};
+const SHOW_LINKS={"01":"https://www.youtube.com/@byGRAINyt","02":"https://www.youtube.com/@byGRAINyt"};
 const showsEl=document.getElementById("shows"),showsBtn=document.getElementById("dockShows");
 showsEl.style.setProperty("--tvnoise",NOISE.replace("baseFrequency='.55'","baseFrequency='.9'"));
 showsEl.querySelectorAll(".show").forEach(a=>{const u=SHOW_LINKS[a.dataset.ch];if(u)a.href=u;else{a.removeAttribute("href");a.querySelector(".go").textContent=T("Coming soon")}});
